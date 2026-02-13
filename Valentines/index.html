@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+
+  <title>For You 💗</title>
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./script.js"></script>
+</head>
+
+<body>
+
+<!-- 🌌 HERO INTRO -->
+<section id="hero-intro" class="section reveal hero">
+  <div class="hero-content">
+    <h1 class="hero-title">Hey Miss Valentine...I made something for you.</h1>
+    <p class="hero-subtitle">
+      Don’t rush. Just scroll slowly and explore. Okay Yao Yao hehe 💗
+    </p>
+
+    <button class="start-btn" onclick="scrollToNext('love-letter')">
+      Start ✨
+    </button>
+  </div>
+</section>
+
+
+<!-- 💌 LOVE LETTER (placeholder for now) -->
+<section id="love-letter" class="section reveal dark-section">
+  <div class="love-card">
+
+    <h2 class="section-title">Some Sweet Chits of Love for You 💗</h2>
+
+    <p id="letter-text" class="letter-text"></p>
+
+    <div id="letter-buttons" class="letter-buttons hidden">
+      <button onclick="showMessage('sweet')">Tell me something sweet</button>
+      <button onclick="showMessage('funny')">Tell me something funny</button>
+      <button onclick="scrollToNext('heart-game')">Continue ✨</button>
+    </div>
+
+  </div>
+</section>
+
+
+
+<!-- 🎮 HEART GAME -->
+<section id="heart-game" class="section reveal alt-section">
+  <div class="game-container">
+    <h2 class="section-title">Catch the Hearts 💗</h2>
+    <p class="game-sub">Move your mouse and catch them. Take your time hehe !</p>
+
+    <div id="game-area"></div>
+
+    <div id="heart-popup" class="heart-popup"></div>
+  </div>
+</section>
+
+
+
+
+
+
+<section id="final-surprise" class="section reveal finale">
+  <div class="final-content">
+
+    <h2 class="section-title">One Last Thing… 💗</h2>
+    <p class="final-sub">I think its time for this my beautiful valentine...</p>
+
+    <button class="final-btn pulse" onclick="openFinalModal()">
+      Tap to Open ✨
+    </button>
+
+  </div>
+</section>
+
+
+
+<!-- 🎁 FINAL MODAL -->
+<div id="finalModal" class="modal">
+  <div class="modal-content big-modal">
+
+    <!-- YOU will write your message here -->
+    <p class="proposal-text">
+      <!-- write your custom message here -->
+     No matter how much we fight, no matter how much we argue, you will always be the one I love the most, you make everything achievable, you're a source of motivation, you're a bundle of laughters and joy, you're like a bright day after a thunderstorm so sweet and lovely. You're the reason for my happiness my love. I wanna see that smile on your face till the end of time. I will work on myself and become a better version of myself. Even the stars will envy the bright shine i'll put on your face. I just want you to know that I really love you. More than anything. You are the embodiement of Love. I am blessed to have experienced your love and i am so greedy that i wanna keep it all to myself. All of it. So now the question is ....
+    </p>
+
+    <!-- QUESTION 1 -->
+    <div class="question">
+      <p>Will you fight with me? 😌</p>
+      <div class="btn-row">
+        <button id="fightYes" class="yes-btn">Yes</button>
+        <button class="no-btn">No</button>
+      </div>
+    </div>
+
+    <!-- QUESTION 2 -->
+    <div class="question">
+      <p>Will you marry me? 💍</p>
+      <div class="btn-row">
+        <button class="yes-btn">Yes</button>
+        <button id="marryNo" class="no-btn">No</button>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- 🎵 Background Music -->
+<audio id="bgMusic" loop preload="auto">
+  <source src="./assets/audio/bg-music.mp3" type="audio/mp3">
+</audio>
+
+<button id="musicToggle" class="music-btn">🔊</button>
+
+
+
+</body>
+</html>
